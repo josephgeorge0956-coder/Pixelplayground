@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelPlayground</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Press Start 2P', cursive;
+      background: #1e1e2f;
+      color: #fff;
+    }
+    header {
+      background: #ff6f61;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #fff;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background: #29294b;
+      padding: 1rem 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ff6f61;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+    .card {
+      background: #2e2e4a;
+      border-radius: 12px;
+      padding: 1rem;
+      width: 200px;
+      text-align: center;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      background: #3a3a6e;
+    }
+    .card a {
+      color: #fff;
+      text-decoration: none;
+      display: block;
+      margin-top: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #29294b;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>PixelPlayground</h1>
+</header>
+
+<nav>
+  <a href="#popular">Popular</a>
+  <a href="#games">Games</a>
+  <a href="#apps">Apps</a>
+  <a href="#extras">Extras</a>
+</nav>
+
+<section class="container" id="popular">
+  <h2>Popular</h2>
+  <div class="card">
+    <strong>1v1.LOL</strong>
+    <a href="https://1v1.lol" target="_blank">Play Now</a>
+  </div>
+  <div class="card">
+    <strong>BitLife</strong>
+    <a href="https://bitlife.com" target="_blank">Play Now</a>
+  </div>
+</section>
+
+<section class="container" id="games">
+  <h2>Games</h2>
+  <div class="card">
+    <strong>Golf Orbit</strong>
+    <a href="https://golforbit.io" target="_blank">Play Now</a>
+  </div>
+  <div class="card">
+    <strong>Agar.io</strong>
+    <a href="https://agar.io" target="_blank">Play Now</a>
+  </div>
+</section>
+
+<section class="container" id="apps">
+  <h2>Apps</h2>
+  <div class="card">
+    <strong>Google Docs</strong>
+    <a href="https://docs.google.com" target="_blank">Open</a>
+  </div>
+  <div class="card">
+    <strong>Canva</strong>
+    <a href="https://www.canva.com" target="_blank">Open</a>
+  </div>
+</section>
+
+<section class="container" id="extras">
+  <h2>Extras</h2>
+  <div class="card">
+    <strong>Puzzle Games</strong>
+    <a href="https://www.jigsawplanet.com" target="_blank">Play Now</a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 PixelPlayground
+</footer>
+
+</body>
+</html>
